@@ -1,6 +1,6 @@
 Protocol : **http**
 
-Test-host : **localhost**
+Host (test) : **localhost**
 
 Port : **8081** 
 
