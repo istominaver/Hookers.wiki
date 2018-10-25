@@ -6,7 +6,7 @@ Port : **8081**
 
 Requests :
  
-* **restaurantsList**
+* [restaurantsList](https://github.com/istominaver/Hookers/wiki/restaurantsList-request#restaurantslist-request)
 
 * **mixesList**
 
