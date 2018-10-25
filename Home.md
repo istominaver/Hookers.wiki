@@ -10,9 +10,5 @@ Requests :
 
 * **mixesList**
 
-## restaurantsList request:
 
-**Path** : /restaurantsList
-
-**Method** : get
 
